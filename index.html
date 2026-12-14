@@ -51,6 +51,11 @@
   /* Hero */
   .hero{background:var(--ink);color:#fff;padding:8px 0 40px}
   .hero .inner{max-width:1080px;margin:0 auto;padding:0 18px}
+  .hero .inner{position:relative}
+  .hero-art{display:none}
+  @media(min-width:900px){
+    .hero-art{display:block;position:absolute;inset-inline-start:0;top:50%;transform:translateY(-50%);width:400px;opacity:.09;pointer-events:none}
+  }
   .eyebrow{display:inline-block;font-size:13px;font-weight:700;color:#f0d3a3;background:rgba(200,137,44,.16);border:1px solid rgba(200,137,44,.4);padding:4px 12px;border-radius:999px;margin-bottom:16px}
   h1{font-size:30px;line-height:1.3;margin:0 0 12px;letter-spacing:-.5px;font-weight:800}
   .hero p.lead{margin:0 0 22px;color:#c7c2b9;font-size:17px;max-width:34em}
@@ -159,6 +164,7 @@
 
 <div class="hero">
   <div class="inner">
+    <svg class="hero-art" viewBox="0 0 64 64" fill="#c8892c" aria-hidden="true"><path d="M11 41.5c0-3.2 2-5.6 5.2-6.4l6.2-1.6 9.6-9.4c1.2-1.2 3.2-1 4.1.4l3.1 4.6-3.4 4.2 9.2 2.6c4.6 1.3 7.5 4.7 7.5 9.1v3.6H11z"/><path d="M9 46h46a4 4 0 0 1 0 8H13a4 4 0 0 1-4-4z"/></svg>
     <span class="eyebrow">متوفر للبيع الآن — جملة</span>
     <h1>كوتشيات رجالي فلات مستورد</h1>
     <p class="lead">٣ موديلات (A79 وA80 وD81)، مقاسات من ٤١ لـ٤٥، كرتونة ١٥ زوج، و٣ ألوان. سعر واحد لكل الموديلات.</p>
@@ -280,15 +286,15 @@
       <p class="sub">الطلب كله على واتساب، في ٣ خطوات.</p>
       <div class="steps">
         <div class="step">
-          <div class="n">١</div>
+          <div class="n">1</div>
           <div><h3>كلّمنا على واتساب</h3><p>اضغط زرار واتساب وابعتلنا رسالة.</p></div>
         </div>
         <div class="step">
-          <div class="n">٢</div>
+          <div class="n">2</div>
           <div><h3>اختار الموديل والمقاس</h3><p>قول الموديل (A79 / A80 / D81) والمقاسات والكمية.</p></div>
         </div>
         <div class="step">
-          <div class="n">٣</div>
+          <div class="n">3</div>
           <div><h3>أكّد الأوردر</h3><p>نأكدلك المتوفر والسعر النهائي قبل أي حاجة.</p></div>
         </div>
       </div>
